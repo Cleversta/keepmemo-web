@@ -1,0 +1,5 @@
+# GitHub Pages: keep developer files in the repo but off the public site.
+exclude:
+  - README.md
+  - INVITATION_SETUP.md
+  - supabase/
