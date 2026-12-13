@@ -208,6 +208,10 @@
         : response === 'declined'
           ? 'Thanks for letting them know.'
           : 'Your date preferences were sent. They’ll see your choices in KeepMemo 💌';
+      if (!(result && result.already_responded) && window.keepmemoCelebrate) {
+        status.className = 'status celebrate';
+        window.keepmemoCelebrate(response === 'declined' ? 'no' : 'yes');
+      }
     } catch (_) {
       status.className = 'status error';
       status.textContent = 'Your reply did not send. Check your connection and try again.';

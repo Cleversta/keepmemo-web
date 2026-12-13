@@ -17,8 +17,10 @@
   <meta name="twitter:description" content="Open your invitation and choose a date and activity.">
   <meta name="twitter:image" content="https://cleversta.github.io/keepmemo-web/assets/app-icon.png">
   <link rel="stylesheet" href="invite.css?v=rich7">
+  <link rel="stylesheet" href="delight.css?v=1">
   <script src="invite-config.js?v=20261101"></script>
-  <script src="invite.js?v=rich8" defer></script>
+  <script src="delight.js?v=1" defer></script>
+  <script src="invite.js?v=rich9" defer></script>
 </head>
 <body>
   <svg class="garden-art" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -55,6 +57,10 @@
 
   <main class="page">
     <article class="invitation" aria-labelledby="title">
+      <span class="sticker st-tl" aria-hidden="true">💌</span>
+      <span class="sticker st-tr" aria-hidden="true">🌹</span>
+      <span class="sticker st-bl" aria-hidden="true">🥂</span>
+      <span class="sticker st-br" aria-hidden="true">✨</span>
       <svg class="flower-mark" viewBox="0 0 72 72" aria-hidden="true">
         <g class="mark-petals">
           <ellipse cx="36" cy="19" rx="7" ry="13" />
@@ -86,7 +92,7 @@
         </section>
         <section id="decisionPane" class="decision-pane" hidden aria-label="Date request response">
           <p>Choose how you’d like to respond.</p>
-          <button id="continueToChoices" type="button">Choose a date and activity</button>
+          <button id="continueToChoices" type="button" data-burst="💐✨💌🌼">Choose a date and activity</button>
           <button id="decline" class="button-secondary" type="button">I can’t make it this time</button>
         </section>
         </section>

@@ -1,0 +1,54 @@
+/* Shared playful touches for the invitation pages: stickers on the card,
+   falling petals and emoji bursts. Still when reduced motion is asked. */
+
+.invitation { position: relative; overflow: visible; }
+
+.sticker {
+  position: absolute; z-index: 3; line-height: 1; font-size: var(--size, 42px);
+  --r: 0deg; transform: rotate(var(--r));
+  filter:
+    drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff)
+    drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff)
+    drop-shadow(0 8px 10px rgb(70 53 38 / 22%));
+  user-select: none;
+  transition: transform .3s cubic-bezier(.3,1.6,.5,1);
+}
+.sticker:hover { transform: rotate(calc(var(--r) + 12deg)) scale(1.15); }
+.st-tl { top: -22px; left: -18px; --r: -14deg; }
+.st-tr { top: -26px; right: -16px; --r: 12deg; --size: 46px; }
+.st-bl { bottom: -20px; left: -14px; --r: 10deg; --size: 38px; }
+.st-br { bottom: -24px; right: -12px; --r: -8deg; --size: 40px; }
+
+.petals { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.petal { position: absolute; top: -30px; width: 12px; height: 16px; border-radius: 80% 0 80% 0; background: var(--c, #c9d4ee); opacity: .7; }
+
+.burst { position: fixed; z-index: 50; pointer-events: none; font-size: 24px; line-height: 1; filter: drop-shadow(0 3px 4px rgb(70 53 38 / 20%)); }
+
+/* The thank-you line after a reply gets a little more room. */
+.status.celebrate { font-size: 17px; color: var(--ink); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .st-tl { animation: bob 6s ease-in-out infinite; }
+  .st-tr { animation: bob 7s ease-in-out -2s infinite; }
+  .st-bl { animation: bob 5.5s ease-in-out -1s infinite; }
+  .st-br { animation: twinkle 2.8s ease-in-out infinite; }
+  @keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+  @keyframes twinkle { 0%, 100% { scale: .85; } 50% { scale: 1.12; } }
+  .petal { animation: fall var(--d, 14s) linear var(--delay, 0s) infinite; }
+  @keyframes fall {
+    0%   { transform: translate(0, -20px) rotate(0deg); }
+    25%  { transform: translate(30px, 25vh) rotate(90deg); }
+    50%  { transform: translate(-20px, 50vh) rotate(180deg); }
+    75%  { transform: translate(25px, 75vh) rotate(270deg); }
+    100% { transform: translate(0, 105vh) rotate(360deg); }
+  }
+}
+
+@media (max-width: 640px) {
+  .sticker { --size: 34px; }
+  .st-tr { --size: 36px; }
+  .st-tl { left: -6px; }
+  .st-tr { right: -4px; }
+  .st-bl { left: -4px; }
+  .st-br { right: -2px; }
+}

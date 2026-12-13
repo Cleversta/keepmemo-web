@@ -17,6 +17,8 @@
   <meta name="twitter:description" content="Tap to open the invite in KeepMemo. Only the two of you can read it.">
   <meta name="twitter:image" content="https://cleversta.github.io/keepmemo-web/assets/app-icon.png">
   <link rel="stylesheet" href="invite.css?v=rich7">
+  <link rel="stylesheet" href="delight.css?v=1">
+  <script src="delight.js?v=1" defer></script>
   <style>
     a.button {
       display: grid;
@@ -52,6 +54,10 @@
 <body>
   <main class="page">
     <article class="invitation" aria-labelledby="title">
+      <span class="sticker st-tl" aria-hidden="true">💬</span>
+      <span class="sticker st-tr" aria-hidden="true">🌿</span>
+      <span class="sticker st-bl" aria-hidden="true">🔒</span>
+      <span class="sticker st-br" aria-hidden="true">✨</span>
       <svg class="flower-mark" viewBox="0 0 72 72" aria-hidden="true">
         <g class="mark-petals">
           <ellipse cx="36" cy="19" rx="7" ry="13" />
@@ -68,7 +74,7 @@
       <p id="lead" class="greeting">Only the two of you can read it. Anything special can be kept as a memory.</p>
 
       <section id="android" hidden>
-        <a id="open" class="button" href="#">Open the invite in KeepMemo</a>
+        <a id="open" class="button" href="#" data-burst="💬💌✨🌼🥰">Open the invite in KeepMemo</a>
         <a id="get" class="button-quiet" href="#">Don’t have KeepMemo yet? Get it free</a>
         <div class="steps">
           <strong>New to KeepMemo?</strong>
