@@ -3,27 +3,27 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cleversta.github.io/keepmemo-web/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://cleversta.github.io/keepmemo-web/assets/app-icon-512.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://cleversta.github.io/keepmemo-web/assets/keepmemo1.jpg</image:loc>
+      <image:loc>https://cleversta.github.io/keepmemo-web/assets/screens/home.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://cleversta.github.io/keepmemo-web/assets/keepmemo2.jpg</image:loc>
+      <image:loc>https://cleversta.github.io/keepmemo-web/assets/screens/person.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://cleversta.github.io/keepmemo-web/assets/keepmemo3.jpg</image:loc>
+      <image:loc>https://cleversta.github.io/keepmemo-web/assets/screens/keeps.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://cleversta.github.io/keepmemo-web/assets/keepmemo4.jpg</image:loc>
+      <image:loc>https://cleversta.github.io/keepmemo-web/assets/screens/memory.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://cleversta.github.io/keepmemo-web/assets/keepmemo5.jpg</image:loc>
+      <image:loc>https://cleversta.github.io/keepmemo-web/assets/screens/plans.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://cleversta.github.io/keepmemo-web/assets/keepmemo6.jpg</image:loc>
+      <image:loc>https://cleversta.github.io/keepmemo-web/assets/screens/chat-shared.jpg</image:loc>
     </image:image>
   </url>
 </urlset>

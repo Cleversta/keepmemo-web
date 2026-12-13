@@ -11,7 +11,8 @@ Clean, SEO-friendly landing page for the KeepMemo app.
 - `privacy.html` — Redirects to the official Privacy Policy
 - `styles.css` — Design system matching the app
 - `assets/app-icon.png` — App icon (used as logo, favicon, and OG image)
-- `assets/keepmemo1.jpg` – `keepmemo6.jpg` — App screenshots shown in the Screenshots gallery
+- `assets/screens/*.jpg` — App screenshots (from KeepMemo-store-listing/_source) used in the feature rows and the Screens strip
+- `assets/og-image.jpg` — Link preview image (the Play Store feature graphic)
 - `robots.txt` + `sitemap.xml` — Basic SEO
 
 ## Links used
