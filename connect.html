@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3ec">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A private chat invite | KeepMemo</title>
+  <meta name="description" content="Someone invited you to a private, end-to-end encrypted chat on KeepMemo.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KeepMemo">
+  <meta property="og:title" content="You’re invited to a private chat 🌿">
+  <meta property="og:description" content="Tap to open the invite in KeepMemo. Only the two of you can read it.">
+  <meta property="og:image" content="https://cleversta.github.io/keepmemo-web/assets/app-icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="You’re invited to a private chat 🌿">
+  <meta name="twitter:description" content="Tap to open the invite in KeepMemo. Only the two of you can read it.">
+  <meta name="twitter:image" content="https://cleversta.github.io/keepmemo-web/assets/app-icon.png">
+  <link rel="stylesheet" href="invite.css?v=rich7">
+  <style>
+    a.button {
+      display: grid;
+      place-items: center;
+      width: 100%;
+      min-height: 52px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #b77e60, #a66d51);
+      color: white;
+      font: 650 15px system-ui, sans-serif;
+      text-decoration: none;
+      box-shadow: 0 6px 14px rgb(166 109 81 / 20%);
+    }
+    a.button-quiet {
+      display: inline-block;
+      margin-top: 14px;
+      color: var(--accent-deep);
+      font: 650 14px system-ui, sans-serif;
+    }
+    .steps {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--accent-soft);
+      color: var(--muted);
+      font: 13.5px/1.6 system-ui, sans-serif;
+      text-align: left;
+    }
+    .steps ol { margin: 6px 0 0; padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="invitation" aria-labelledby="title">
+      <svg class="flower-mark" viewBox="0 0 72 72" aria-hidden="true">
+        <g class="mark-petals">
+          <ellipse cx="36" cy="19" rx="7" ry="13" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(60 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(120 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(180 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(240 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(300 36 36)" />
+          <circle cx="36" cy="36" r="6" class="mark-center" />
+        </g>
+      </svg>
+      <p class="eyebrow">Private chat</p>
+      <h1 id="title">You’re invited to a private chat</h1>
+      <p id="lead" class="greeting">Only the two of you can read it. Anything special can be kept as a memory.</p>
+
+      <section id="android" hidden>
+        <a id="open" class="button" href="#">Open the invite in KeepMemo</a>
+        <a id="get" class="button-quiet" href="#">Don’t have KeepMemo yet? Get it free</a>
+        <div class="steps">
+          <strong>New to KeepMemo?</strong>
+          <ol>
+            <li>Tap the button above. It takes you to Google Play.</li>
+            <li>Install KeepMemo, then come back to this page.</li>
+            <li>Tap the button again. The invite opens in the app.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="other" hidden>
+        <p class="muted">KeepMemo is on Android for now. An iPhone version is coming soon.</p>
+        <p class="muted">Open this link on an Android phone to accept the invite.</p>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="footer">Invites work once and end after 3 days · <a href="./" style="color:inherit">KeepMemo</a></p>
+    </article>
+  </main>
+  <script>
+    (function () {
+      var PACKAGE = 'com.cleversta.keepmemo';
+      var PLAY = 'https://play.google.com/store/apps/details?id=' + PACKAGE;
+      var params = new URLSearchParams(location.search);
+      var invite = params.get('i') || '';
+      var name = (params.get('n') || '').trim().slice(0, 40);
+      var status = document.getElementById('status');
+
+      if (!/^[A-Za-z0-9_-]{6,128}$/.test(invite)) {
+        document.getElementById('title').textContent = 'This invite link is incomplete';
+        document.getElementById('lead').textContent =
+          'Ask for a new invite from inside KeepMemo, or scan the QR picture that came with it.';
+        return;
+      }
+      if (name) {
+        document.getElementById('title').textContent = name + ' invited you to a private chat';
+      }
+
+      // Android opens KeepMemo when it is installed; otherwise Chrome goes
+      // to the fallback, Google Play.
+      var intent = 'intent://connect/' + encodeURIComponent(invite) +
+        '#Intent;scheme=keepmemo;package=' + PACKAGE +
+        ';S.browser_fallback_url=' + encodeURIComponent(PLAY) + ';end';
+
+      if (/android/i.test(navigator.userAgent)) {
+        document.getElementById('android').hidden = false;
+        document.getElementById('open').href = intent;
+        document.getElementById('get').href = PLAY;
+      } else {
+        document.getElementById('other').hidden = false;
+        status.textContent = '';
+      }
+    })();
+  </script>
+</body>
+</html>
