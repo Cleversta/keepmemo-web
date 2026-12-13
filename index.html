@@ -69,7 +69,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=3" />
+<link rel="stylesheet" href="styles.css?v=4" />
 <link rel="icon" type="image/png" sizes="128x128" href="assets/app-icon-128.png" />
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 </head>
@@ -95,11 +95,12 @@
 
 <main>
 <!-- ========== HERO ========== -->
-<section class="hero">
-  <div class="container hero-grid">
+<section class="hero" style="position: relative;">
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="container hero-grid" style="position: relative; z-index: 1;">
     <div class="hero-text">
       <span class="eyebrow">Notes &amp; memories for the people you love</span>
-      <h1>Never forget a birthday. <em>Never lose a moment.</em></h1>
+      <h1 aria-label="Never forget a birthday. Never lose a moment."><span class="word" style="--i:0">Never</span> <span class="word" style="--i:1">forget</span> <span class="word" style="--i:2">a</span> <span class="word" style="--i:3">birthday.</span> <em><span class="word" style="--i:4">Never</span> <span class="word" style="--i:5">lose</span> <span class="word" style="--i:6">a</span> <span class="word underline" style="--i:7">moment.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 60 4, 120 18, 180 9 S 270 6, 296 11"/></svg></span></em></h1>
       <p class="lead">KeepMemo keeps everything about the people you love in one calm place: their birthdays, the little things they like, and the moments you share. It stays private, on your phone.</p>
       <div class="hero-actions">
         <a href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite" class="btn btn-primary">
@@ -119,16 +120,24 @@
       <div class="phone phone-back"><img src="assets/screens/memory.jpg" alt="" width="720" height="1600" /></div>
       <div class="phone phone-front"><img src="assets/screens/home.jpg" alt="" width="720" height="1600" fetchpriority="high" /></div>
       <div class="chip chip-birthday"><i>🎂</i><div><b>Mum’s birthday</b><span>in 3 days · gift idea saved</span></div></div>
+      <span class="sticker st-cake">🎂</span>
+      <span class="sticker st-flower">🌼</span>
+      <span class="sticker st-letter">💌</span>
+      <span class="sticker st-camera">📷</span>
+      <span class="sticker st-gift">🎁</span>
+      <span class="sticker st-spark">✨</span>
       <div class="chip chip-otd"><i>🌼</i><div><b>On this day</b><span>2 years ago, with Alex</span></div></div>
     </div>
   </div>
 </section>
 
+<div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span><em>🎂</em>Birthdays</span><span><em>🌼</em>Memories</span><span><em>🎁</em>Gift ideas</span><span><em>💌</em>Date invitations</span><span><em>🎙️</em>Their voice</span><span><em>📷</em>Photos</span><span><em>📝</em>Notes</span><span><em>🔒</em>Private</span><span><em>💬</em>Chat</span><span><em>🌿</em>On this day</span><span><em>🎂</em>Birthdays</span><span><em>🌼</em>Memories</span><span><em>🎁</em>Gift ideas</span><span><em>💌</em>Date invitations</span><span><em>🎙️</em>Their voice</span><span><em>📷</em>Photos</span><span><em>📝</em>Notes</span><span><em>🔒</em>Private</span><span><em>💬</em>Chat</span><span><em>🌿</em>On this day</span></div></div>
+
 <!-- ========== THREE PROMISES ========== -->
 <section class="section" id="features" style="padding-top: 24px;">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Why people keep it</span>
+      <span class="head-sticker" aria-hidden="true">🌷</span><br /><span class="eyebrow">Why people keep it</span>
       <h2>Three small promises</h2>
       <p class="lead">Not a contacts app and not a social network. A quiet place that remembers for you.</p>
     </div>
@@ -171,7 +180,7 @@
 <section class="section" style="padding-top: 0;">
   <div class="container">
     <div class="feature">
-      <div class="feature-art"><div class="phone"><img src="assets/screens/person.jpg" alt="Emma Williams' page in KeepMemo: best friend since 2025, 8 memories, what you've grown together and the next moment" width="720" height="1600" loading="lazy" /></div></div>
+      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>🎂</em>Reminder on!</span><span class="badge badge-b" aria-hidden="true"><em>🌱</em>8 memories together</span><div class="phone"><img src="assets/screens/person.jpg" alt="Emma Williams' page in KeepMemo: best friend since 2025, 8 memories, what you've grown together and the next moment" width="720" height="1600" loading="lazy" /></div></div>
       <div class="feature-text">
         <span class="eyebrow">People</span>
         <h2>Grow your story with each person</h2>
@@ -185,7 +194,7 @@
     </div>
 
     <div class="feature flip">
-      <div class="feature-art"><div class="phone"><img src="assets/screens/keeps.jpg" alt="Keeps in KeepMemo: memories with photos and written moments from November 2026" width="720" height="1600" loading="lazy" /></div></div>
+      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>❤️</em>Kept</span><span class="badge badge-b" aria-hidden="true"><em>📸</em>Sunday on the pier</span><div class="phone"><img src="assets/screens/keeps.jpg" alt="Keeps in KeepMemo: memories with photos and written moments from November 2026" width="720" height="1600" loading="lazy" /></div></div>
       <div class="feature-text">
         <span class="eyebrow">Keeps</span>
         <h2>Your memories, beautifully kept</h2>
@@ -199,7 +208,7 @@
     </div>
 
     <div class="feature">
-      <div class="feature-art"><div class="phone"><img src="assets/screens/plans.jpg" alt="Plans in KeepMemo: coming up tomorrow, and past plans asking 'Did this happen?' with We did it and Save as memory" width="720" height="1600" loading="lazy" /></div></div>
+      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>✅</em>We did it!</span><span class="badge badge-b" aria-hidden="true"><em>🌼</em>Saved as a memory</span><div class="phone"><img src="assets/screens/plans.jpg" alt="Plans in KeepMemo: coming up tomorrow, and past plans asking 'Did this happen?' with We did it and Save as memory" width="720" height="1600" loading="lazy" /></div></div>
       <div class="feature-text">
         <span class="eyebrow">Plans</span>
         <h2>Plan time together</h2>
@@ -213,7 +222,7 @@
     </div>
 
     <div class="feature flip">
-      <div class="feature-art"><div class="phone"><img src="assets/screens/date-invitation.jpg" alt="Choosing a date idea for a date invitation: dinner date, coffee and a walk, picnic, movie night" width="720" height="1600" loading="lazy" /></div></div>
+      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>💌</em>Invitation sent</span><span class="badge badge-b" aria-hidden="true"><em>🥰</em>She said yes!</span><div class="phone"><img src="assets/screens/date-invitation.jpg" alt="Choosing a date idea for a date invitation: dinner date, coffee and a walk, picnic, movie night" width="720" height="1600" loading="lazy" /></div></div>
       <div class="feature-text">
         <span class="eyebrow">Date invitations</span>
         <h2>Ask someone out, sweetly</h2>
@@ -227,7 +236,7 @@
     </div>
 
     <div class="feature">
-      <div class="feature-art"><div class="phone"><img src="assets/screens/chat-shared.jpg" alt="A private KeepMemo chat with Emma: a shared place on a map, a shared plan and a photo" width="720" height="1600" loading="lazy" /></div></div>
+      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>🔒</em>Only you two</span><span class="badge badge-b" aria-hidden="true"><em>📍</em>Place shared</span><div class="phone"><img src="assets/screens/chat-shared.jpg" alt="A private KeepMemo chat with Emma: a shared place on a map, a shared plan and a photo" width="720" height="1600" loading="lazy" /></div></div>
       <div class="feature-text">
         <span class="eyebrow">Private chat</span>
         <h2>Share more than words</h2>
@@ -246,7 +255,7 @@
 <section class="section more-band">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">And quietly, also</span>
+      <span class="head-sticker" aria-hidden="true">🧺</span><br /><span class="eyebrow">And quietly, also</span>
       <h2>Much more inside</h2>
     </div>
     <div class="more-grid">
@@ -266,7 +275,7 @@
 <section class="section" id="screens">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">A look inside</span>
+      <span class="head-sticker" aria-hidden="true">📱</span><br /><span class="eyebrow">A look inside</span>
       <h2>What it actually looks like</h2>
       <p class="lead">Calm, warm and simple. Tap a screen to see it bigger.</p>
     </div>
@@ -312,7 +321,7 @@
 <section class="section" id="support">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Built solo, shipped free</span>
+      <span class="head-sticker" aria-hidden="true">☕</span><br /><span class="eyebrow">Built solo, shipped free</span>
       <h2>Support the developer</h2>
     </div>
     <div class="support-grid">
@@ -336,7 +345,7 @@
 <section class="section" id="feedback" style="padding-top: 0;">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Write to me</span>
+      <span class="head-sticker" aria-hidden="true">✉️</span><br /><span class="eyebrow">Write to me</span>
       <h2>Share your feedback</h2>
       <p class="lead">Found a bug, or have an idea? Every message goes straight to me, and I read all of them.</p>
     </div>
@@ -372,7 +381,7 @@
 <section class="section" id="faq" style="padding-top: 0;">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Common questions</span>
+      <span class="head-sticker" aria-hidden="true">💭</span><br /><span class="eyebrow">Common questions</span>
       <h2>Frequently asked</h2>
     </div>
     <div class="faq">
@@ -396,7 +405,7 @@
       <img class="icon" src="assets/app-icon-512.png" alt="The KeepMemo app icon" width="88" height="88" loading="lazy" />
       <h2>Hold on to the people and moments you love</h2>
       <p class="lead">Free on Google Play. No ads, no account, nothing locked.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite" class="btn btn-primary">
+      <a href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite" class="btn btn-primary" data-burst>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4Zm10.5 8.1 2.6-2.7-10-5.7c-.5-.3-1-.4-1.4-.3l8.8 8.7Zm0 2.6-8.8 8.7c.4.1.9 0 1.4-.3l10-5.7-2.6-2.7Zm5.6-3.6-2.1-1.2-2.8 2.9 2.8 2.9 2.1-1.2c1.1-.6 1.1-2.8 0-3.4Z"/></svg>
         Get it free on Google Play
       </a>
@@ -479,6 +488,46 @@
       if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
     }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
     revealable.forEach(el => { el.classList.add('reveal'); io.observe(el); });
+  }
+
+  // Petals and little emoji bursts, only when motion is welcome.
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still) {
+    const petals = document.getElementById('petals');
+    const colours = ['#c9d4ee', '#e8c3b4', '#cfd8c4', '#f1d9a8', '#dcc6e6'];
+    for (let i = 0; i < 16; i++) {
+      const p = document.createElement('span');
+      p.className = 'petal';
+      p.style.left = (Math.random() * 100) + '%';
+      p.style.setProperty('--c', colours[i % colours.length]);
+      p.style.setProperty('--d', (11 + Math.random() * 9).toFixed(1) + 's');
+      p.style.setProperty('--delay', (-Math.random() * 18).toFixed(1) + 's');
+      p.style.scale = (0.6 + Math.random() * 0.8).toFixed(2);
+      petals.appendChild(p);
+    }
+
+    const emoji = ['🎂', '💐', '💌', '✨', '❤️', '🌼', '🎁', '🥰'];
+    function burst(el) {
+      const r = el.getBoundingClientRect();
+      for (let i = 0; i < 9; i++) {
+        const b = document.createElement('span');
+        b.className = 'burst';
+        b.textContent = emoji[Math.floor(Math.random() * emoji.length)];
+        b.style.left = (r.left + r.width * (0.15 + Math.random() * 0.7)) + 'px';
+        b.style.top = (r.top + r.height / 2) + 'px';
+        document.body.appendChild(b);
+        const dx = (Math.random() - 0.5) * 140, dy = -(70 + Math.random() * 110);
+        b.animate([
+          { transform: 'translate(0,0) scale(.4) rotate(0deg)', opacity: 0 },
+          { transform: `translate(${dx * 0.4}px, ${dy * 0.5}px) scale(1.1) rotate(${dx / 4}deg)`, opacity: 1, offset: 0.35 },
+          { transform: `translate(${dx}px, ${dy}px) scale(.9) rotate(${dx / 2}deg)`, opacity: 0 }
+        ], { duration: 1100 + Math.random() * 500, easing: 'cubic-bezier(.2,.7,.3,1)' }).onfinish = () => b.remove();
+      }
+    }
+    document.querySelectorAll('[data-burst]').forEach(el => {
+      let last = 0;
+      el.addEventListener('pointerenter', () => { const now = Date.now(); if (now - last > 1200) { last = now; burst(el); } });
+    });
   }
 
   // Screenshot viewer.
