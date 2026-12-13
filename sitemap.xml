@@ -26,4 +26,16 @@
       <image:loc>https://cleversta.github.io/keepmemo-web/assets/screens/chat-shared.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://cleversta.github.io/keepmemo-web/birthday-reminder-app.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://cleversta.github.io/keepmemo-web/gift-ideas-tracker.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://cleversta.github.io/keepmemo-web/relationship-journal-app.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
 </urlset>
