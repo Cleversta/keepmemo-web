@@ -116,14 +116,18 @@
 
       // Android opens KeepMemo when it is installed; otherwise Chrome goes
       // to the fallback, Google Play.
+      // Play keeps the invite through the install, so KeepMemo can open it
+      // on first launch without the link being tapped again.
+      var PLAY_INVITE = PLAY + '&referrer=' +
+        encodeURIComponent('keepmemo_invite=' + invite);
       var intent = 'intent://connect/' + encodeURIComponent(invite) +
         '#Intent;scheme=keepmemo;package=' + PACKAGE +
-        ';S.browser_fallback_url=' + encodeURIComponent(PLAY) + ';end';
+        ';S.browser_fallback_url=' + encodeURIComponent(PLAY_INVITE) + ';end';
 
       if (/android/i.test(navigator.userAgent)) {
         document.getElementById('android').hidden = false;
         document.getElementById('open').href = intent;
-        document.getElementById('get').href = PLAY;
+        document.getElementById('get').href = PLAY_INVITE;
       } else {
         document.getElementById('other').hidden = false;
         status.textContent = '';
