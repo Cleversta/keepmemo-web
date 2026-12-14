@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3ec">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A memory kept with you | KeepMemo</title>
+  <meta name="description" content="Someone kept a memory with you on KeepMemo, a private place for the little things about the people you love.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KeepMemo">
+  <meta property="og:title" content="A memory kept with you 🌿">
+  <meta property="og:description" content="Keep the little things about the people you love. Private, free, on your phone.">
+  <meta property="og:image" content="https://cleversta.github.io/keepmemo-web/assets/app-icon.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="A memory kept with you 🌿">
+  <meta name="twitter:description" content="Keep the little things about the people you love. Private, free, on your phone.">
+  <meta name="twitter:image" content="https://cleversta.github.io/keepmemo-web/assets/app-icon.png">
+  <link rel="stylesheet" href="invite.css?v=rich7">
+  <link rel="stylesheet" href="delight.css?v=1">
+  <script src="delight.js?v=1" defer></script>
+  <style>
+    a.button {
+      display: grid;
+      place-items: center;
+      width: 100%;
+      min-height: 52px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #b77e60, #a66d51);
+      color: white;
+      font: 650 15px system-ui, sans-serif;
+      text-decoration: none;
+      box-shadow: 0 6px 14px rgb(166 109 81 / 20%);
+    }
+    .ideas {
+      margin: 22px 0 0;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--accent-soft);
+      color: var(--muted);
+      font: 13.5px/1.6 system-ui, sans-serif;
+      text-align: left;
+    }
+    .ideas ul { margin: 6px 0 0; padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="invitation" aria-labelledby="title">
+      <span class="sticker st-tl" aria-hidden="true">📸</span>
+      <span class="sticker st-tr" aria-hidden="true">🌿</span>
+      <span class="sticker st-bl" aria-hidden="true">💛</span>
+      <span class="sticker st-br" aria-hidden="true">✨</span>
+      <svg class="flower-mark" viewBox="0 0 72 72" aria-hidden="true">
+        <g class="mark-petals">
+          <ellipse cx="36" cy="19" rx="7" ry="13" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(60 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(120 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(180 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(240 36 36)" />
+          <ellipse cx="36" cy="19" rx="7" ry="13" transform="rotate(300 36 36)" />
+          <circle cx="36" cy="36" r="6" class="mark-center" />
+        </g>
+      </svg>
+      <p class="eyebrow">A memory with you</p>
+      <h1 id="title">Someone kept a memory with you</h1>
+      <p class="greeting">You matter to them. KeepMemo is where they keep the little things about the people they love, and you can keep yours too.</p>
+
+      <section id="android" hidden>
+        <a id="get" class="button" href="#" data-burst="💛🌿📸✨🌼">Get KeepMemo, it’s free</a>
+      </section>
+      <section id="other" hidden>
+        <p class="muted">KeepMemo is on Android for now. An iPhone version is coming soon.</p>
+      </section>
+
+      <div class="ideas">
+        <strong>What you can keep</strong>
+        <ul>
+          <li>Photos and little moments with the people you love</li>
+          <li>Birthdays, with a gentle reminder before the day</li>
+          <li>What they love, so gifts are easy</li>
+        </ul>
+      </div>
+
+      <p class="footer">Private · stays on your phone · <a href="./" style="color:inherit">KeepMemo</a></p>
+    </article>
+  </main>
+  <script>
+    (function () {
+      var PLAY = 'https://play.google.com/store/apps/details?id=com.cleversta.keepmemo' +
+        '&referrer=utm_source%3Dkeepmemo_share%26utm_medium%3Dkept_page';
+      var name = (new URLSearchParams(location.search).get('n') || '').trim().slice(0, 40);
+      if (name) {
+        // textContent, never innerHTML: the name comes from the link.
+        document.getElementById('title').textContent = name + ' kept a memory with you';
+      }
+      if (/android/i.test(navigator.userAgent)) {
+        document.getElementById('android').hidden = false;
+        document.getElementById('get').href = PLAY;
+      } else {
+        document.getElementById('other').hidden = false;
+      }
+    })();
+  </script>
+</body>
+</html>
