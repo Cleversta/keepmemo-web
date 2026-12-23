@@ -3,36 +3,40 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>KeepMemo — Notes & Memories for the People You Love · Birthday Reminders</title>
-<meta name="description" content="Never forget a birthday, never lose a moment. KeepMemo keeps notes, memories, birthdays and gift ideas for the people you love, private on your phone. Bring in birthdays from your contacts in one tap. Free, no ads, no account." />
+<title>KeepMemo — A private app for you and your closest people</title>
+<meta name="description" content="Share your days with the few people who matter most. Moments on a pin board, chats only you two can read, My Day for 24 hours, and your own memories, journal and birthdays. Free, no ads, no strangers." />
 <meta name="author" content="Marason Tleitu" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
-<meta name="theme-color" content="#F8F3EC" />
+<meta name="theme-color" content="#FFFFFF" />
 <link rel="canonical" href="https://cleversta.github.io/keepmemo-web/" />
+<link rel="icon" href="assets/app-icon-128.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="KeepMemo — Hold on to the people and moments you love" />
-<meta property="og:description" content="Birthdays, memories, gift ideas and private chat for the people you love. Free, no ads, stays on your phone." />
+<meta property="og:title" content="KeepMemo — Just you and your people" />
+<meta property="og:description" content="A private place to share your days with your closest people, and keep what matters. Free, no ads, no strangers." />
 <meta property="og:url" content="https://cleversta.github.io/keepmemo-web/" />
 <meta property="og:site_name" content="KeepMemo" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content="https://cleversta.github.io/keepmemo-web/assets/og-image.jpg" />
 <meta property="og:image:width" content="1024" />
 <meta property="og:image:height" content="500" />
-<meta property="og:image:alt" content="KeepMemo: hold on to the people and moments you love" />
+<meta property="og:image:alt" content="KeepMemo" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="KeepMemo — Hold on to the people and moments you love" />
-<meta name="twitter:description" content="Birthdays, memories, gift ideas and private chat for the people you love. Free, no ads, stays on your phone." />
+<meta name="twitter:title" content="KeepMemo — Just you and your people" />
+<meta name="twitter:description" content="A private place to share your days with your closest people, and keep what matters. Free, no ads, no strangers." />
 <meta name="twitter:image" content="https://cleversta.github.io/keepmemo-web/assets/og-image.jpg" />
-<meta name="twitter:image:alt" content="KeepMemo: hold on to the people and moments you love" />
-
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Caveat:wght@600&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="home.css" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "KeepMemo: Notes & Memories",
+  "name": "KeepMemo",
   "operatingSystem": "Android",
-  "applicationCategory": "LifestyleApplication",
-  "description": "Notes and memories for the people you love. Birthday and anniversary reminders (bring them in from your contacts), gift ideas, photo, voice and written memories, On this day, plans, date invitations and private end-to-end encrypted chat. Offline-first, no ads, no account needed.",
+  "applicationCategory": "SocialNetworkingApplication",
+  "description": "A private app for you and your closest people. Share Moments and My Day with friends you choose, chat end-to-end encrypted, send Thinking of you, and keep your own memories, journal, plans and birthdays. Free, no ads.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Marason Tleitu", "url": "https://cleversta.github.io/about_me/" },
   "url": "https://cleversta.github.io/keepmemo-web/",
@@ -40,292 +44,210 @@
   "isAccessibleForFree": true,
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.cleversta.keepmemo",
   "installUrl": "https://play.google.com/store/apps/details?id=com.cleversta.keepmemo",
-  "sameAs": ["https://play.google.com/store/apps/details?id=com.cleversta.keepmemo"],
-  "screenshot": [
-    "https://cleversta.github.io/keepmemo-web/assets/screens/home.jpg",
-    "https://cleversta.github.io/keepmemo-web/assets/screens/person.jpg",
-    "https://cleversta.github.io/keepmemo-web/assets/screens/keeps.jpg",
-    "https://cleversta.github.io/keepmemo-web/assets/screens/memory.jpg",
-    "https://cleversta.github.io/keepmemo-web/assets/screens/plans.jpg",
-    "https://cleversta.github.io/keepmemo-web/assets/screens/chat-shared.jpg"
-  ]
+  "sameAs": ["https://play.google.com/store/apps/details?id=com.cleversta.keepmemo"]
 }
 </script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    { "@type": "Question", "name": "Is KeepMemo free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every feature in KeepMemo is free, with no subscriptions and nothing locked. Warm Mark is an optional one-time way to support the developer; the app works the same without it. No account is needed to start." } },
-    { "@type": "Question", "name": "Can KeepMemo bring in birthdays from my contacts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. When you start, or anytime later, KeepMemo can read the birthdays and anniversaries already saved in your phone's contacts. People with a birthday are ticked for you, nobody is added without your tick, and their reminders are turned on." } },
-    { "@type": "Question", "name": "Does KeepMemo have ads?", "acceptedAnswer": { "@type": "Answer", "text": "No. KeepMemo is ad-free." } },
-    { "@type": "Question", "name": "Does KeepMemo work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. KeepMemo is offline-first. Private chat and encrypted Google Drive backup are optional and use the internet only when you turn them on." } },
-    { "@type": "Question", "name": "Is KeepMemo chat private?", "acceptedAnswer": { "@type": "Answer", "text": "Chat is optional and one-to-one. You invite someone with a link or a QR code, and messages are end-to-end encrypted on your phone before they are sent." } },
-    { "@type": "Question", "name": "Is KeepMemo on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. KeepMemo is on Android today; an iPhone version is planned." } }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is KeepMemo free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. No ads, no subscriptions, nothing locked. Warm Mark is an optional one-time extra that helps the developer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who can see what I share?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only the friends you choose. There is no public profile, no feed for strangers and no follower counts."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is it private?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Chats, Moments and My Day are end-to-end encrypted on your phone before they are sent. Your memories, journal, notes and plans stay on your phone."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why do I need a Google account?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "So your friends can find you and your encrypted backup can come back on a new phone. Friends never see your email."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I add friends?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Share your @ID, show your QR code, or send your link. They say yes before you can chat. No phone number needed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if I change phones?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sign in with the same Google account and enter your backup passphrase. Your things come back from your own Google Drive."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I still keep birthdays and memories?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Big days, memories, journal and plans are all in My space, just for you."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is KeepMemo on iPhone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not yet. KeepMemo is on Android today."
+   }
+  }
+ ]
 }
 </script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=5" />
-<link rel="icon" type="image/png" sizes="128x128" href="assets/app-icon-128.png" />
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 </head>
 <body>
-
-<header class="site-header">
-  <div class="container nav">
-    <a href="index.html" class="logo">
-      <span class="logo-mark"><img src="assets/app-icon-128.png" alt="" width="38" height="38" /></span>
-      KeepMemo
-    </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#features">Features</a></li>
-      <li><a href="#screens">Screens</a></li>
-      <li><a href="#privacy">Privacy</a></li>
-      <li><a href="#support">Support</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#download" class="nav-cta">Get it free</a></li>
-    </ul>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="./"><img src="assets/app-icon-128.png" alt="" width="32" height="32" />KeepMemo</a>
+    <button class="menu" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <div class="links" id="navLinks">
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="#support">Support</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite">Get it on Google Play</a>
+    </div>
+  </nav>
 </header>
 
-<main>
-<!-- ========== HERO ========== -->
-<section class="hero" style="position: relative;">
-  <div class="petals" id="petals" aria-hidden="true"></div>
-  <div class="container hero-grid" style="position: relative; z-index: 1;">
-    <div class="hero-text">
-      <span class="eyebrow">Notes &amp; memories for the people you love</span>
-      <h1 aria-label="Never forget a birthday. Never lose a moment."><span class="word" style="--i:0">Never</span> <span class="word" style="--i:1">forget</span> <span class="word" style="--i:2">a</span> <span class="word" style="--i:3">birthday.</span> <em><span class="word" style="--i:4">Never</span> <span class="word" style="--i:5">lose</span> <span class="word" style="--i:6">a</span> <span class="word underline" style="--i:7">moment.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 60 4, 120 18, 180 9 S 270 6, 296 11"/></svg></span></em></h1>
-      <p class="lead">KeepMemo keeps everything about the people you love in one calm place: their birthdays, the little things they like, and the moments you share. It stays private, on your phone.</p>
-      <div class="hero-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite" class="btn btn-primary">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4Zm10.5 8.1 2.6-2.7-10-5.7c-.5-.3-1-.4-1.4-.3l8.8 8.7Zm0 2.6-8.8 8.7c.4.1.9 0 1.4-.3l10-5.7-2.6-2.7Zm5.6-3.6-2.1-1.2-2.8 2.9 2.8 2.9 2.1-1.2c1.1-.6 1.1-2.8 0-3.4Z"/></svg>
-          Get it free on Google Play
-        </a>
-        <a href="#features" class="btn btn-secondary">See what's inside</a>
+<main id="main">
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Just you and<br />your people.</h1>
+      <p class="sub">A private place to share your days with the few people who matter most, and keep what matters.</p>
+      <div class="row">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4Zm10.5 8.1 2.6-2.7-10-5.7c-.5-.3-1-.4-1.4-.3l8.8 8.7Zm0 2.6-8.8 8.7c.4.1.9 0 1.4-.3l10-5.7-2.6-2.7Zm5.6-3.6-2.1-1.2-2.8 2.9 2.8 2.9 2.1-1.2c1.1-.6 1.1-2.8 0-3.4Z"/></svg>Get it on Google Play</a>
+        <a class="btn ghost" href="#features">How it works</a>
       </div>
-      <ul class="trust">
-        <li>Free, nothing locked</li>
-        <li>No ads</li>
-        <li>No account needed</li>
+      <p class="tiny">Free · No ads · No strangers · Android 7 and up</p>
+    </div>
+    <div class="phone" role="img" aria-label="KeepMemo Home: friends' photos and notes pinned on a board">
+      <div class="screen">
+        <div class="sbar"><span>KeepMemo</span><span>♡ ✉</span></div>
+        <div class="pills"><span class="pill on">Moments</span><span class="pill">Just me</span></div>
+        <div class="board">
+          <div class="pin pol float" style="left:0;top:6px;rotate:-4deg"><span class="dot"></span><i style="background:linear-gradient(135deg,#f4c9a8,#d98c6a)"></i><div class="cap">beach day ☀</div></div>
+          <div class="pin note float b" style="right:4px;top:20px;rotate:3deg"><span class="tape"></span>miss you already, see you sunday!</div>
+          <div class="pin pol float c" style="right:0;top:190px;rotate:5deg"><span class="tape"></span><i style="background:linear-gradient(135deg,#bcd3c4,#7fa58e)"></i><div class="cap">our walk</div></div>
+          <div class="pin pol float b" style="left:6px;top:215px;rotate:-2deg"><span class="dot"></span><i style="background:linear-gradient(135deg,#d9cbe9,#a48cc4)"></i><div class="cap">mia's cake 🎂</div></div>
+        </div>
+        <div class="tabs" aria-hidden="true"><span>⌂</span><span>👥</span><b>+</b><span>💬</span><span>◉</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="eyebrow">Not another feed</div>
+    <h2>Small on purpose.</h2>
+    <p class="lead">KeepMemo is for your close people, not your followers.</p>
+    <div class="three">
+      <div class="card reveal"><div class="ic">🔒</div><h3>Only who you choose</h3><p>No public profile, no strangers, no follower counts.</p></div>
+      <div class="card reveal"><div class="ic">✕</div><h3>No ads, ever</h3><p>Nothing to scroll forever. Nothing sold.</p></div>
+      <div class="card reveal"><div class="ic">♡</div><h3>Keep what matters</h3><p>A friend's moment can become your memory.</p></div>
+    </div>
+  </section>
+
+  <section aria-label="What you can do">
+    <div class="feat reveal">
+      <div class="txt"><div class="eyebrow">Home</div><h3>Moments, pinned up like a board.</h3><p>Photos and notes from your friends land as polaroids, sticky notes and postcards. Not a feed.</p></div>
+      <div class="mini" aria-hidden="true"><div class="stage">
+        <div class="pin pol float" style="left:10px;top:10px;rotate:-5deg"><span class="dot"></span><i style="background:linear-gradient(135deg,#f4c9a8,#d98c6a)"></i><div class="cap">sunday</div></div>
+        <div class="pin note float c" style="left:140px;top:40px;rotate:4deg"><span class="tape"></span>proud of you ⭐</div>
+      </div></div>
+    </div>
+    <div class="feat rev reveal">
+      <div class="txt"><div class="eyebrow">Chat</div><h3>Chats only you two can read.</h3><p>End-to-end encrypted. Photos, voice, video, files, and little things like postcards, letters and time capsules.</p></div>
+      <div class="mini" aria-hidden="true"><div class="bubbles"><div class="bub">long day at work 😮‍💨</div><div class="bub me">💪 You've got this</div><div class="bub">♥ sent one back</div></div></div>
+    </div>
+    <div class="feat reveal">
+      <div class="txt"><div class="eyebrow">For two</div><h3>Thinking of you, in one tap.</h3><p>Send a heart, a few words, or a heartbeat they can feel. Even from your home screen.</p></div>
+      <div class="mini" aria-hidden="true"><div><div class="heart">♥</div><div class="chips"><span class="chip">💪 You've got this</span><span class="chip">🌙 Rest well</span><span class="chip">🍜 Eat something</span><span class="chip">🤍 Miss you</span></div></div></div>
+    </div>
+    <div class="feat rev reveal">
+      <div class="txt"><div class="eyebrow">My Day</div><h3>Your day, for 24 hours.</h3><p>A little look at today for your friends. Then it's gone.</p></div>
+      <div class="mini" aria-hidden="true"><div class="circles"><div class="circ"><i style="background:linear-gradient(135deg,#f4c9a8,#d98c6a)"></i></div><div class="circ"><i style="background:linear-gradient(135deg,#bcd3c4,#7fa58e)"></i></div><div class="circ seen"><i style="background:linear-gradient(135deg,#d9cbe9,#a48cc4)"></i></div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Just for you</div>
+    <h2>Your own space, too.</h2>
+    <p class="lead">Memories, journal, plans and notes. Only you see them.</p>
+    <div class="grid4">
+      <div class="g reveal"><span class="e">📷</span><b>Memories</b><span>Photos, words and voice.</span></div>
+      <div class="g reveal"><span class="e">🎂</span><b>Big days</b><span>Birthdays you won't miss.</span></div>
+      <div class="g reveal"><span class="e">📖</span><b>Journal</b><span>A few lines a day.</span></div>
+      <div class="g reveal"><span class="e">🗓</span><b>Plans &amp; study</b><span>Timetable, exams, plans.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="id">
+      <div><div class="eyebrow">Friends</div><h2>Add friends by their @ID.</h2><p class="lead">Or a QR code, or a link. They say yes before you can chat. No phone number needed.</p></div>
+      <div class="idcard reveal" aria-hidden="true"><div class="av"></div><div class="handle">@mia_4827</div><div style="color:var(--ink3);font-size:14px">Mia</div><div class="qr"></div></div>
+    </div>
+  </section>
+
+  <section id="privacy" style="border:0;padding-top:20px">
+    <div class="priv reveal">
+      <div><div class="eyebrow">Privacy</div><h2>Your things stay yours.</h2><p class="lead">What you share goes only to the friends you pick. Everything else stays on your phone.</p>
+        <a class="btn ghost" href="https://cleversta.github.io/privacy-policy/">Read the privacy policy</a></div>
+      <ul>
+        <li><div class="chk">✓</div><div>End-to-end encrypted<span>Chats, Moments and My Day.</span></div></li>
+        <li><div class="chk">✓</div><div>Backup in your own Google Drive<span>Locked with your passphrase.</span></div></li>
+        <li><div class="chk">✓</div><div>No ads, nothing sold<span>No tracking, no data brokers.</span></div></li>
+        <li><div class="chk">✓</div><div>Delete your account any time<span>From the app, or <a href="delete-account.html" style="color:#bbb">here</a>.</span></div></li>
       </ul>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="blob"></div>
-      <div class="phone phone-back"><img src="assets/screens/memory.jpg" alt="" width="720" height="1600" /></div>
-      <div class="phone phone-front"><img src="assets/screens/home.jpg" alt="" width="720" height="1600" fetchpriority="high" /></div>
-      <div class="chip chip-birthday"><i>🎂</i><div><b>Mum’s birthday</b><span>in 3 days · gift idea saved</span></div></div>
-      <span class="sticker st-cake">🎂</span>
-      <span class="sticker st-flower">🌼</span>
-      <span class="sticker st-letter">💌</span>
-      <span class="sticker st-camera">📷</span>
-      <span class="sticker st-gift">🎁</span>
-      <span class="sticker st-spark">✨</span>
-      <div class="chip chip-otd"><i>🌼</i><div><b>On this day</b><span>2 years ago, with Alex</span></div></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<div class="ribbon" aria-hidden="true"><div class="ribbon-track"><span><em>🎂</em>Birthdays</span><span><em>🌼</em>Memories</span><span><em>🎁</em>Gift ideas</span><span><em>💌</em>Date invitations</span><span><em>🎙️</em>Their voice</span><span><em>📷</em>Photos</span><span><em>📝</em>Notes</span><span><em>🔒</em>Private</span><span><em>💬</em>Chat</span><span><em>🌿</em>On this day</span><span><em>🎂</em>Birthdays</span><span><em>🌼</em>Memories</span><span><em>🎁</em>Gift ideas</span><span><em>💌</em>Date invitations</span><span><em>🎙️</em>Their voice</span><span><em>📷</em>Photos</span><span><em>📝</em>Notes</span><span><em>🔒</em>Private</span><span><em>💬</em>Chat</span><span><em>🌿</em>On this day</span></div></div>
+  <section id="faq">
+    <div class="eyebrow">FAQ</div>
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Is KeepMemo free?</summary><p>Yes. No ads, no subscriptions, nothing locked. Warm Mark is an optional one-time extra that helps the developer.</p></details>
+      <details><summary>Who can see what I share?</summary><p>Only the friends you choose. There is no public profile, no feed for strangers and no follower counts.</p></details>
+      <details><summary>Is it private?</summary><p>Chats, Moments and My Day are end-to-end encrypted on your phone before they are sent. Your memories, journal, notes and plans stay on your phone.</p></details>
+      <details><summary>Why do I need a Google account?</summary><p>So your friends can find you and your encrypted backup can come back on a new phone. Friends never see your email.</p></details>
+      <details><summary>How do I add friends?</summary><p>Share your @ID, show your QR code, or send your link. They say yes before you can chat. No phone number needed.</p></details>
+      <details><summary>What if I change phones?</summary><p>Sign in with the same Google account and enter your backup passphrase. Your things come back from your own Google Drive.</p></details>
+      <details><summary>Can I still keep birthdays and memories?</summary><p>Yes. Big days, memories, journal and plans are all in My space, just for you.</p></details>
+      <details><summary>Is KeepMemo on iPhone?</summary><p>Not yet. KeepMemo is on Android today.</p></details>
+    </div>
+  </section>
 
-<!-- ========== THREE PROMISES ========== -->
-<section class="section" id="features" style="padding-top: 24px;">
-  <div class="container">
-    <div class="section-head">
-      <span class="head-sticker" aria-hidden="true">🌷</span><br /><span class="eyebrow">Why people keep it</span>
-      <h2>Three small promises</h2>
-      <p class="lead">Not a contacts app and not a social network. A quiet place that remembers for you.</p>
-    </div>
-    <div class="promises">
-      <article class="promise">
-        <div class="icon tint-rose">🎂</div>
-        <h3>Never miss a birthday</h3>
-        <p>Bring in the birthdays already saved in your phone, in one tap. KeepMemo reminds you the day before and on the day.</p>
-        <ul>
-          <li>Birthdays, anniversaries and any special day</li>
-          <li>Gift ideas waiting on their page</li>
-          <li>Message or write to them from the reminder</li>
-        </ul>
-      </article>
-      <article class="promise">
-        <div class="icon tint-blue">📷</div>
-        <h3>Keep the moments</h3>
-        <p>A photo, a few words, their voice. Kept with the people who were there, before the day fades.</p>
-        <ul>
-          <li>Photos, video, voice notes and words</li>
-          <li><i>On this day</i> brings good days back</li>
-          <li>A private journal for your own thoughts</li>
-        </ul>
-      </article>
-      <article class="promise">
-        <div class="icon tint-sage">🌿</div>
-        <h3>Everything about someone</h3>
-        <p>Each person gets their own page: what they like, what they told you once, and everything you share.</p>
-        <ul>
-          <li>Favourites, sizes, the little things</li>
-          <li>Gifts given, so you never repeat one</li>
-          <li>Memories, plans and notes together</li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ========== FEATURE ROWS ========== -->
-<section class="section" style="padding-top: 0;">
-  <div class="container">
-    <div class="feature">
-      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>🎂</em>Reminder on!</span><span class="badge badge-b" aria-hidden="true"><em>🌱</em>8 memories together</span><div class="phone"><img src="assets/screens/person.jpg" alt="Emma Williams' page in KeepMemo: best friend since 2025, 8 memories, what you've grown together and the next moment" width="720" height="1600" loading="lazy" /></div></div>
-      <div class="feature-text">
-        <span class="eyebrow">People</span>
-        <h2>Grow your story with each person</h2>
-        <p>Every memory, gift and plan you share with someone lives on their page. Open it before you see them and remember what matters.</p>
-        <ul class="ticks">
-          <li>Bring people in from your contacts, or add just a name</li>
-          <li>Their birthday, favourites and the little things</li>
-          <li>See what you’ve grown together over time</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature flip">
-      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>❤️</em>Kept</span><span class="badge badge-b" aria-hidden="true"><em>📸</em>Sunday on the pier</span><div class="phone"><img src="assets/screens/keeps.jpg" alt="Keeps in KeepMemo: memories with photos and written moments from November 2026" width="720" height="1600" loading="lazy" /></div></div>
-      <div class="feature-text">
-        <span class="eyebrow">Keeps</span>
-        <h2>Your memories, beautifully kept</h2>
-        <p>Photos, words and journal pages in one calm place. Share a photo from any app straight into KeepMemo, or keep something in one tap from Home.</p>
-        <ul class="ticks">
-          <li>Photos, video, voice notes, places and feelings</li>
-          <li>Journal and quick notes with checklists</li>
-          <li>Search by person, place or tag</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature">
-      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>✅</em>We did it!</span><span class="badge badge-b" aria-hidden="true"><em>🌼</em>Saved as a memory</span><div class="phone"><img src="assets/screens/plans.jpg" alt="Plans in KeepMemo: coming up tomorrow, and past plans asking 'Did this happen?' with We did it and Save as memory" width="720" height="1600" loading="lazy" /></div></div>
-      <div class="feature-text">
-        <span class="eyebrow">Plans</span>
-        <h2>Plan time together</h2>
-        <p>A dinner, a trip, a call you keep meaning to make. KeepMemo reminds you, then asks “How was it?” afterwards and turns the day into a memory.</p>
-        <ul class="ticks">
-          <li>With a date, or kept for “Someday”</li>
-          <li>Little steps to get ready</li>
-          <li>Mark it done and keep it as a memory</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature flip">
-      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>💌</em>Invitation sent</span><span class="badge badge-b" aria-hidden="true"><em>🥰</em>She said yes!</span><div class="phone"><img src="assets/screens/date-invitation.jpg" alt="Choosing a date idea for a date invitation: dinner date, coffee and a walk, picnic, movie night" width="720" height="1600" loading="lazy" /></div></div>
-      <div class="feature-text">
-        <span class="eyebrow">Date invitations</span>
-        <h2>Ask someone out, sweetly</h2>
-        <p>Make a little invitation with a few dates and ideas to choose from. Send it as a link: it opens in any browser, so they don’t need the app to say yes.</p>
-        <ul class="ticks">
-          <li>Dinner, coffee and a walk, a picnic, or your own idea</li>
-          <li>They pick the day and what to do</li>
-          <li>Their answer comes back to you</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="feature">
-      <div class="feature-art"><span class="badge badge-a" aria-hidden="true"><em>🔒</em>Only you two</span><span class="badge badge-b" aria-hidden="true"><em>📍</em>Place shared</span><div class="phone"><img src="assets/screens/chat-shared.jpg" alt="A private KeepMemo chat with Emma: a shared place on a map, a shared plan and a photo" width="720" height="1600" loading="lazy" /></div></div>
-      <div class="feature-text">
-        <span class="eyebrow">Private chat</span>
-        <h2>Share more than words</h2>
-        <p>Chat one-to-one with the people you love and share memories, plans, places and photos. Anything special they send can be kept in your memories.</p>
-        <ul class="ticks">
-          <li>End-to-end encrypted: only the two of you can read it</li>
-          <li>Invite with a link or a QR code, no phone number needed</li>
-          <li>Optional: KeepMemo works fully without it</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== MUCH MORE ========== -->
-<section class="section more-band">
-  <div class="container">
-    <div class="section-head">
-      <span class="head-sticker" aria-hidden="true">🧺</span><br /><span class="eyebrow">And quietly, also</span>
-      <h2>Much more inside</h2>
-    </div>
-    <div class="more-grid">
-      <div class="more-item"><span class="emoji">🎁</span><b>Gift ideas</b><span>Note an idea the moment you hear it.</span></div>
-      <div class="more-item"><span class="emoji">🖼️</span><b>Cards &amp; keepsakes</b><span>Turn a photo into a card to share.</span></div>
-      <div class="more-item"><span class="emoji">💌</span><b>Future capsules</b><span>A letter to open on a later date.</span></div>
-      <div class="more-item"><span class="emoji">📊</span><b>Your year</b><span>A gentle look back, month by month.</span></div>
-      <div class="more-item"><span class="emoji">📱</span><b>Widgets &amp; shortcuts</b><span>Today’s people and quick keep on Home.</span></div>
-      <div class="more-item"><span class="emoji">🔍</span><b>Insights</b><span>Tap a question, answered on your phone.</span></div>
-      <div class="more-item"><span class="emoji">📄</span><b>PDF export</b><span>Memories you can print and hold.</span></div>
-      <div class="more-item"><span class="emoji">🌙</span><b>Light &amp; dark</b><span>Calm in the day, soft at night.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== SCREENS ========== -->
-<section class="section" id="screens">
-  <div class="container">
-    <div class="section-head">
-      <span class="head-sticker" aria-hidden="true">📱</span><br /><span class="eyebrow">A look inside</span>
-      <h2>What it actually looks like</h2>
-      <p class="lead">Calm, warm and simple. Tap a screen to see it bigger.</p>
-    </div>
-  </div>
-  <div class="screens" id="screensStrip">
-    <figure><div class="phone"><img src="assets/screens/home.jpg" alt="Home: today's friendship anniversary, keep something from today, your November" data-gallery="km" data-index="0" width="720" height="1600" loading="lazy" /></div><figcaption>Home</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/people.jpg" alt="People: close to you, partner, family" data-gallery="km" data-index="1" width="720" height="1600" loading="lazy" /></div><figcaption>The people you love</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/person.jpg" alt="A person's page with memories, journal, gifts and plans" data-gallery="km" data-index="2" width="720" height="1600" loading="lazy" /></div><figcaption>Each person’s page</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/memory.jpg" alt="A memory: Sunday on the pier, with Alex" data-gallery="km" data-index="3" width="720" height="1600" loading="lazy" /></div><figcaption>A memory</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/keeps.jpg" alt="Keeps: memories, journal and notes" data-gallery="km" data-index="4" width="720" height="1600" loading="lazy" /></div><figcaption>Keeps</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/plans.jpg" alt="Plans: coming up, someday and done" data-gallery="km" data-index="5" width="720" height="1600" loading="lazy" /></div><figcaption>Plans</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/plan.jpg" alt="A plan: Emma's gallery opening, with a reminder and little steps" data-gallery="km" data-index="6" width="720" height="1600" loading="lazy" /></div><figcaption>A plan</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/date-invitation.jpg" alt="Choose a date idea for a date invitation" data-gallery="km" data-index="7" width="720" height="1600" loading="lazy" /></div><figcaption>Date invitations</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/chats.jpg" alt="Chats: start your first chat with your people" data-gallery="km" data-index="8" width="720" height="1600" loading="lazy" /></div><figcaption>Chats</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/chat.jpg" alt="A private conversation with Emma" data-gallery="km" data-index="9" width="720" height="1600" loading="lazy" /></div><figcaption>Private chat</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/chat-shared.jpg" alt="Sharing a place, a plan and a photo in chat" data-gallery="km" data-index="10" width="720" height="1600" loading="lazy" /></div><figcaption>Share more than words</figcaption></figure>
-    <figure><div class="phone"><img src="assets/screens/menu.jpg" alt="The menu: your year, timeline, starred, calendar, insights and extras" data-gallery="km" data-index="11" width="720" height="1600" loading="lazy" /></div><figcaption>Everything else</figcaption></figure>
-  </div>
-  <p class="screens-hint">Swipe or scroll sideways to see more →</p>
-</section>
-
-<!-- ========== PRIVACY ========== -->
-<section class="section" id="privacy">
-  <div class="container">
-    <div class="privacy-card">
-      <div>
-        <span class="eyebrow">A promise, not a feature</span>
-        <h2>Your memories stay yours.</h2>
-        <p>KeepMemo was built offline-first, on purpose. Everything lives on your phone. Nothing is sold, and there is no cloud AI reading your life.</p>
-        <p style="margin-top: 16px;"><a href="https://cleversta.github.io/privacy-policy/" target="_blank" rel="noopener">Read the full Privacy Policy →</a></p>
-      </div>
-      <ul class="privacy-points">
-        <li><b>On your phone</b><span>Your people, notes and memories stay on your device.</span></li>
-        <li><b>No account needed</b><span>Open the app and start. Google sign-in only for chat or Drive backup.</span></li>
-        <li><b>Locked backups</b><span>Drive backups are encrypted with a passphrase only you know.</span></li>
-        <li><b>App lock</b><span>A PIN or your fingerprint keeps it yours, even if someone picks up your phone.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ========== SUPPORT ========== -->
-<section class="section" id="support">
-  <div class="container">
-    <div class="section-head">
-      <span class="head-sticker" aria-hidden="true">☕</span><br /><span class="eyebrow">Built solo, shipped free</span>
-      <h2>Support the developer</h2>
-    </div>
-    <div class="support-grid">
-      <div class="support-story">
+  <section id="support">
+    <div class="eyebrow">Support</div>
+    <h2>Made by one person.</h2>
+    <div class="two">
+      <div class="story">
         <p>KeepMemo is made by <strong>Marason Tleitu</strong>, a self-taught developer in Malaysia. Free, ad-free and subscription-free, on purpose.</p>
         <p>I got tired of apps that quietly make money from their users, so I built the opposite. I work at a restaurant to get by while I build these apps. If KeepMemo made your day a little easier, a small tip helps keep it free for everyone.</p>
         <p>Inside the app, <strong>Warm Mark</strong> is another way to help: an optional one-time support with a few warm thank-you touches. It never unlocks any part of the app.</p>
@@ -338,17 +260,12 @@
         <a class="support-link" href="mailto:cleverstar02@gmail.com?subject=KeepMemo%20hello"><i>✉️</i><div><b>Say hello</b><span>cleverstar02@gmail.com</span></div></a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ========== FEEDBACK ========== -->
-<section class="section" id="feedback" style="padding-top: 0;">
-  <div class="container">
-    <div class="section-head">
-      <span class="head-sticker" aria-hidden="true">✉️</span><br /><span class="eyebrow">Write to me</span>
-      <h2>Share your feedback</h2>
-      <p class="lead">Found a bug, or have an idea? Every message goes straight to me, and I read all of them.</p>
-    </div>
+  <section id="feedback">
+    <div class="eyebrow">Write to me</div>
+    <h2>Share your feedback</h2>
+    <p class="lead">Found a bug, or have an idea? Every message goes straight to me.</p>
     <form class="feedback-card" id="feedbackForm" novalidate>
       <div class="form-row">
         <label class="field">Your name (optional)<input id="fb-name" type="text" autocomplete="name" /></label>
@@ -363,113 +280,39 @@
         </label>
       </div>
       <label class="field">Your message<textarea id="fb-message" required></textarea></label>
-      <button type="submit" class="btn btn-primary" style="width: 100%;">Send feedback</button>
+      <button type="submit" class="btn">Send feedback</button>
       <p class="form-note">This opens your email app. If nothing opens, use the copy buttons that appear.</p>
       <div class="fallback" id="feedbackFallback" hidden>
         <p id="copyStatus" role="status" aria-live="polite"></p>
         <pre id="fallbackPreview"></pre>
-        <div class="actions">
-          <button type="button" class="btn btn-secondary" id="copyEmailBtn">Copy email address</button>
-          <button type="button" class="btn btn-secondary" id="copyMessageBtn">Copy full message</button>
+        <div class="row">
+          <button type="button" class="btn ghost" id="copyEmailBtn">Copy email address</button>
+          <button type="button" class="btn ghost" id="copyMessageBtn">Copy full message</button>
         </div>
       </div>
     </form>
-  </div>
-</section>
+  </section>
 
-<!-- ========== FAQ ========== -->
-<section class="section" id="faq" style="padding-top: 0;">
-  <div class="container">
-    <div class="section-head">
-      <span class="head-sticker" aria-hidden="true">💭</span><br /><span class="eyebrow">Common questions</span>
-      <h2>Frequently asked</h2>
-    </div>
-    <div class="faq">
-      <details><summary>Is KeepMemo free?</summary><p>Yes. Every feature is free: no subscriptions, no paywalls, nothing locked. No account is needed to start.</p></details>
-      <details><summary>Can it bring in birthdays from my contacts?</summary><p>Yes. When you start, or anytime later, KeepMemo can read the birthdays and anniversaries already saved in your phone’s contacts. People with a birthday are ticked for you, nobody is added without your tick, and their reminders are turned on.</p></details>
-      <details><summary>What is Warm Mark?</summary><p>An optional, one-time way to support the developer. As a thank-you you get a soft glowing mark, a private Warm Space and a few warm touches. It doesn’t unlock any part of the app.</p></details>
-      <details><summary>Does it have ads?</summary><p>No. No banners, no video ads, no “watch to unlock”.</p></details>
-      <details><summary>Does it work offline?</summary><p>Yes, fully offline-first. Private chat and Google Drive backup are optional and use the internet only when you turn them on.</p></details>
-      <details><summary>Is my data private?</summary><p>Yes. Everything stays on your device by default, with no cloud AI and an optional PIN or fingerprint lock. Drive backups are encrypted with your own passphrase before they leave your phone.</p></details>
-      <details><summary>Is the chat private?</summary><p>Chat is optional and one-to-one. You invite someone with a link or a QR code, and messages are end-to-end encrypted on your phone before they’re sent. Photos and voice notes are kept on your phone, and the server copy is removed once delivered.</p></details>
-      <details><summary>What is On this day?</summary><p>A memory from the same date in a past year, brought back on the day it happened, like finding an old letter. Days with nothing to show stay quiet.</p></details>
-      <details><summary>Is KeepMemo on iPhone?</summary><p>Not yet. KeepMemo is on Android today, and an iPhone version is planned.</p></details>
-    </div>
+  <div class="end">
+    <img src="assets/app-icon-512.png" alt="" width="72" height="72" loading="lazy" />
+    <h2>Your people are waiting.</h2>
+    <p class="lead">Bring the few who matter.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4Zm10.5 8.1 2.6-2.7-10-5.7c-.5-.3-1-.4-1.4-.3l8.8 8.7Zm0 2.6-8.8 8.7c.4.1.9 0 1.4-.3l10-5.7-2.6-2.7Zm5.6-3.6-2.1-1.2-2.8 2.9 2.8 2.9 2.1-1.2c1.1-.6 1.1-2.8 0-3.4Z"/></svg>Get it on Google Play</a>
   </div>
-</section>
-
-<!-- ========== DOWNLOAD ========== -->
-<section class="section" id="download" style="padding-top: 0;">
-  <div class="container">
-    <div class="download">
-      <img class="icon" src="assets/app-icon-512.png" alt="The KeepMemo app icon" width="88" height="88" loading="lazy" />
-      <h2>Hold on to the people and moments you love</h2>
-      <p class="lead">Free on Google Play. No ads, no account, nothing locked.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dwebsite" class="btn btn-primary" data-burst>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.4.7-.4 1.2v16.4c0 .5.1.9.4 1.2l9.2-9.4-9.2-9.4Zm10.5 8.1 2.6-2.7-10-5.7c-.5-.3-1-.4-1.4-.3l8.8 8.7Zm0 2.6-8.8 8.7c.4.1.9 0 1.4-.3l10-5.7-2.6-2.7Zm5.6-3.6-2.1-1.2-2.8 2.9 2.8 2.9 2.1-1.2c1.1-.6 1.1-2.8 0-3.4Z"/></svg>
-        Get it free on Google Play
-      </a>
-      <p class="muted" style="margin-top: 16px; font-size: .9rem;">Android 7 and up · iPhone version planned</p>
-    </div>
-  </div>
-</section>
+</div>
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="logo"><span class="logo-mark"><img src="assets/app-icon-128.png" alt="" width="38" height="38" /></span>KeepMemo</a>
-        <p class="footer-tagline">Notes and memories for the people you love. Private, free, no ads.</p>
-      </div>
-      <div>
-        <h4>App</h4>
-        <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#screens">Screens</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo">Google Play</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Guides</h4>
-        <ul>
-          <li><a href="birthday-reminder-app.html">Birthday reminders</a></li>
-          <li><a href="gift-ideas-tracker.html">Gift ideas tracker</a></li>
-          <li><a href="relationship-journal-app.html">Relationship journal</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>About</h4>
-        <ul>
-          <li><a href="https://cleversta.github.io/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
-          <li><a href="https://cleversta.github.io/about_me/" target="_blank" rel="noopener">About the developer</a></li>
-          <li><a href="delete-account.html">Delete your account</a></li>
-          <li><a href="#support">Support / Donate</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="#feedback">Send feedback</a></li>
-          <li><a href="mailto:cleverstar02@gmail.com">cleverstar02@gmail.com</a></li>
-        </ul>
-      </div>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="./"><img src="assets/app-icon-128.png" alt="" width="32" height="32" />KeepMemo</a><p style="margin-top:10px">Just you and your people. Private, free, no ads.</p></div>
+      <div><h4>App</h4><ul><li><a href="#features">Features</a></li><li><a href="#faq">FAQ</a></li><li><a href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo">Google Play</a></li></ul></div>
+      <div><h4>Guides</h4><ul><li><a href="birthday-reminder-app.html">Birthday reminders</a></li><li><a href="gift-ideas-tracker.html">Gift ideas tracker</a></li><li><a href="relationship-journal-app.html">Relationship journal</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="https://cleversta.github.io/privacy-policy/">Privacy Policy</a></li><li><a href="delete-account.html">Delete your account</a></li><li><a href="https://cleversta.github.io/about_me/">About the developer</a></li><li><a href="#feedback">Send feedback</a></li></ul></div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 KeepMemo · Built solo by Marason Tleitu</span>
-      <span>Made with care for the people who matter.</span>
-    </div>
+    <div class="foot-bottom">© 2026 KeepMemo · Built solo by Marason Tleitu</div>
   </div>
 </footer>
-
-<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Screenshot viewer">
-  <button class="close" id="lightboxClose" aria-label="Close">✕</button>
-  <button class="prev" id="lightboxPrev" aria-label="Previous screen">‹</button>
-  <img id="lightboxImg" alt="" />
-  <button class="next" id="lightboxNext" aria-label="Next screen">›</button>
-  <span class="count" id="lightboxCount"></span>
-</div>
 
 <script>
   // Menu on small screens.
@@ -484,100 +327,21 @@
     menuToggle.setAttribute('aria-expanded', 'false');
   }));
 
-  // Header gets a soft background once you scroll.
-  const header = document.querySelector('.site-header');
-  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 20);
+  // A thin line under the header once you scroll.
+  const header = document.querySelector('.top');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Gentle reveal as sections come into view.
-  const revealable = document.querySelectorAll('.promise, .feature, .more-item, .privacy-card, .support-story, .support-link, .faq details, .download');
+  // Soft rise as things come into view.
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const io = new IntersectionObserver(entries => entries.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
     }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    revealable.forEach(el => { el.classList.add('reveal'); io.observe(el); });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
   }
-
-  // Petals and little emoji bursts, only when motion is welcome.
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!still) {
-    const petals = document.getElementById('petals');
-    const colours = ['#c9d4ee', '#e8c3b4', '#cfd8c4', '#f1d9a8', '#dcc6e6'];
-    for (let i = 0; i < 16; i++) {
-      const p = document.createElement('span');
-      p.className = 'petal';
-      p.style.left = (Math.random() * 100) + '%';
-      p.style.setProperty('--c', colours[i % colours.length]);
-      p.style.setProperty('--d', (11 + Math.random() * 9).toFixed(1) + 's');
-      p.style.setProperty('--delay', (-Math.random() * 18).toFixed(1) + 's');
-      p.style.scale = (0.6 + Math.random() * 0.8).toFixed(2);
-      petals.appendChild(p);
-    }
-
-    const emoji = ['🎂', '💐', '💌', '✨', '❤️', '🌼', '🎁', '🥰'];
-    function burst(el) {
-      const r = el.getBoundingClientRect();
-      for (let i = 0; i < 9; i++) {
-        const b = document.createElement('span');
-        b.className = 'burst';
-        b.textContent = emoji[Math.floor(Math.random() * emoji.length)];
-        b.style.left = (r.left + r.width * (0.15 + Math.random() * 0.7)) + 'px';
-        b.style.top = (r.top + r.height / 2) + 'px';
-        document.body.appendChild(b);
-        const dx = (Math.random() - 0.5) * 140, dy = -(70 + Math.random() * 110);
-        b.animate([
-          { transform: 'translate(0,0) scale(.4) rotate(0deg)', opacity: 0 },
-          { transform: `translate(${dx * 0.4}px, ${dy * 0.5}px) scale(1.1) rotate(${dx / 4}deg)`, opacity: 1, offset: 0.35 },
-          { transform: `translate(${dx}px, ${dy}px) scale(.9) rotate(${dx / 2}deg)`, opacity: 0 }
-        ], { duration: 1100 + Math.random() * 500, easing: 'cubic-bezier(.2,.7,.3,1)' }).onfinish = () => b.remove();
-      }
-    }
-    document.querySelectorAll('[data-burst]').forEach(el => {
-      let last = 0;
-      el.addEventListener('pointerenter', () => { const now = Date.now(); if (now - last > 1200) { last = now; burst(el); } });
-    });
-  }
-
-  // Screenshot viewer.
-  (function () {
-    const box = document.getElementById('lightbox');
-    const img = document.getElementById('lightboxImg');
-    const count = document.getElementById('lightboxCount');
-    const shots = Array.from(document.querySelectorAll('img[data-gallery="km"]'));
-    let idx = 0, lastFocused = null;
-    function show(i) {
-      idx = (i + shots.length) % shots.length;
-      img.src = shots[idx].src; img.alt = shots[idx].alt;
-      count.textContent = (idx + 1) + ' / ' + shots.length;
-    }
-    function open(i) {
-      lastFocused = document.activeElement; show(i);
-      box.classList.add('open'); box.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-      document.getElementById('lightboxClose').focus();
-    }
-    function close() {
-      box.classList.remove('open'); box.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = ''; img.src = '';
-      if (lastFocused) lastFocused.focus();
-    }
-    shots.forEach((s, i) => {
-      s.tabIndex = 0;
-      s.addEventListener('click', () => open(i));
-      s.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
-    });
-    document.getElementById('lightboxClose').addEventListener('click', close);
-    document.getElementById('lightboxPrev').addEventListener('click', () => show(idx - 1));
-    document.getElementById('lightboxNext').addEventListener('click', () => show(idx + 1));
-    box.addEventListener('click', e => { if (e.target === box) close(); });
-    document.addEventListener('keydown', e => {
-      if (!box.classList.contains('open')) return;
-      if (e.key === 'Escape') close();
-      if (e.key === 'ArrowLeft') show(idx - 1);
-      if (e.key === 'ArrowRight') show(idx + 1);
-    });
-  })();
 
   // Feedback: opens the email app, with copy buttons as a fallback.
   (function () {
