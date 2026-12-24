@@ -7,7 +7,7 @@ Clean, SEO-friendly landing page for the KeepMemo app.
 
 ## Files
 
-- `index.html` — Main landing page (features, screenshots, FAQ, support, feedback)
+- `index.html` — Main landing page (features, screenshots, FAQ, about, feedback)
 - `privacy.html` — Redirects to the official Privacy Policy
 - `styles.css` — Design system matching the app
 - `assets/app-icon.png` — App icon (used as logo, favicon, and OG image)
