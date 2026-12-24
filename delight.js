@@ -7,7 +7,7 @@
     var box = document.createElement('div');
     box.className = 'petals';
     box.setAttribute('aria-hidden', 'true');
-    var colours = ['#c9d4ee', '#e8c3b4', '#cfd8c4', '#f1d9a8', '#dcc6e6'];
+    var colours = ['#c9d8f7', '#f7c9de', '#dfe9fb', '#fde9a9', '#fbdcea'];
     for (var i = 0; i < 14; i++) {
       var p = document.createElement('span');
       p.className = 'petal';

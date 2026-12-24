@@ -36,11 +36,11 @@
   min-height: 52px;
   border: 0;
   border-radius: 15px;
-  background: linear-gradient(135deg, #b77e60, #a66d51);
+  background: #141414;
   color: white;
   font: 650 15px system-ui, sans-serif;
   text-decoration: none;
-  box-shadow: 0 6px 14px rgb(166 109 81 / 20%);
+  box-shadow: 0 6px 14px rgb(0 0 0 / 8%);
   cursor: pointer;
 }
 .bt-button[disabled] { opacity: .6; cursor: default; }
@@ -53,14 +53,14 @@
   text-decoration: underline;
   cursor: pointer;
 }
-.bt-note { margin: 14px 0 0; color: #938777; font: 12.5px/1.6 system-ui, sans-serif; }
+.bt-note { margin: 14px 0 0; color: #767676; font: 12.5px/1.6 system-ui, sans-serif; }
 .bt-message {
   margin: 16px 0 0;
   padding: 14px 16px;
   border-radius: 16px;
   background: var(--accent-soft);
   color: var(--ink);
-  font: italic 16px/1.6 Georgia, serif;
+  font: italic 16px/1.6 Inter, system-ui, sans-serif;
 }
 
 /* The gift page: a wall of little prints. */
@@ -68,13 +68,13 @@
 .bt-print {
   padding: 10px 10px 14px;
   border-radius: 6px;
-  background: #fffefa;
+  background: #ffffff;
   box-shadow: 0 10px 22px rgb(59 42 26 / 13%), 0 1px 3px rgb(59 42 26 / 6%);
 }
 .bt-print:nth-child(odd) { transform: rotate(-1.2deg); }
 .bt-print:nth-child(even) { transform: rotate(1deg); }
 .bt-print img { display: block; width: 100%; border-radius: 3px; }
-.bt-print p { margin: 10px 4px 0; color: var(--ink); font: 16px/1.6 Georgia, serif; white-space: pre-wrap; }
+.bt-print p { margin: 10px 4px 0; color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; white-space: pre-wrap; }
 .bt-print .bt-from { margin-top: 8px; color: var(--accent-deep); font: 600 15px/1.4 system-ui, sans-serif; text-align: right; }
 @media (min-width: 640px) {
   .bt-wall { grid-template-columns: 1fr 1fr; }

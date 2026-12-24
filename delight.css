@@ -9,7 +9,7 @@
   filter:
     drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff)
     drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff)
-    drop-shadow(0 8px 10px rgb(70 53 38 / 22%));
+    drop-shadow(0 8px 10px rgb(0 0 0 / 22%));
   user-select: none;
   transition: transform .3s cubic-bezier(.3,1.6,.5,1);
 }
@@ -22,7 +22,7 @@
 .petals { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
 .petal { position: absolute; top: -30px; width: 12px; height: 16px; border-radius: 80% 0 80% 0; background: var(--c, #c9d4ee); opacity: .7; }
 
-.burst { position: fixed; z-index: 50; pointer-events: none; font-size: 24px; line-height: 1; filter: drop-shadow(0 3px 4px rgb(70 53 38 / 20%)); }
+.burst { position: fixed; z-index: 50; pointer-events: none; font-size: 24px; line-height: 1; filter: drop-shadow(0 3px 4px rgb(0 0 0 / 20%)); }
 
 /* The thank-you line after a reply gets a little more room. */
 .status.celebrate { font-size: 17px; color: var(--ink); }
